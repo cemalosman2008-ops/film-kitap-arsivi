@@ -1,0 +1,7 @@
+﻿build/
+__pycache__/
+*.py[cod]
+*.apk
+*.sha1
+.venv/
+.vscode/
